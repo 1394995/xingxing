@@ -1,6 +1,6 @@
 {
   "app": "造梦工坊 · 玩法演示 Demo",
-  "backupAt": "2026-12-09T21:31:21",
+  "backupAt": "2026-12-10T21:30:29",
   "source": "线上 API 失败: HTTP Error 502: Bad Gateway -> 本地数据库无存档 -> 本地规则快照",
   "type": "single",
   "state": {
